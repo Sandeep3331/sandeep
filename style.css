@@ -1,25 +1,30 @@
 body {
   width: 100%;
   margin: 0;
+
 }
 
-h1,p, ul {
+h1,h2, h4, p, ul {
   margin: 0;
   padding: 0;
 }
+
+
+
 
 /* Header Navbar Styles */
 .navbar {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  position: absolute;
+  position: relative;
+  z-index: 1000;
   width: 100%;
   background-color: transparent;
 }
 .logo{
-    height: 8rem;
-    border-radius: 22px;
+    height: 10rem;
+    
     
 }
 
@@ -43,30 +48,41 @@ h1,p, ul {
   display: flex;
   list-style: none;
   gap: 59px;
+  margin: 0 -53px 43px;
+  letter-spacing: 5px;
 }
 
 .menu-list .menu-list-items {
-  padding: 0.5rem 1rem;
+
+
 }
 
 /* Main Hero Section Styles */
 .hero {
-  background-image: url("./Skyline34.jpg");
+  
   background-repeat: no-repeat;
   background-size: cover;
   width: 100%;
   height: 100%;
   display: flex;
   align-items: flex;
-  justify-content: start;
+  justify-content: center;
   background-color: white;
+ 
+}
+.hero .bg-video {
+ 
+  width: 100%;
+  height: 854px;
+  object-fit: cover;
+ 
 }
 
 .hero .intro {
   text-align: center;
   margin: 50px 5rem;
-  padding-top: 15%;
-  position: relative;
+  padding-top: 5%;
+  position: absolute;
 }
 
 .hero .intro-buttons {
@@ -75,12 +91,17 @@ h1,p, ul {
   align-items: center;
   justify-content: space-evenly;
 }
+.button-container {
+  display: flex;
+  justify-content: center;
+
+}
 
 /* About section styles */
 .about {
   display: flex;
   align-items: center;
-  background-image: linear-gradient(45deg, #061bb8, #0891b7);
+  background: linear-gradient(234deg,rgba(153, 153, 153, 1) 0%, rgba(0, 0, 0, 1) 100%);
   justify-content: space-between;
   width: auto;
 }
@@ -95,13 +116,14 @@ h1,p, ul {
  .about-image img {
   height: 600px;
   width: 450px;
+  margin: 0.3rem;
 
 }
 
 /* Portfolio section styles */
 .portfolio {
-  margin: 4.8rem 0;
-  padding: 0 5rem;
+  
+  padding: 2rem 5rem 5rem;
   background-color: rgb(255, 255, 255);
 }
 
@@ -118,10 +140,13 @@ h1,p, ul {
 }
 
 .port-card .image img {
-  height: 200px;
+  height: 100%;
   width: 100%;
-  border-top-right-radius: 20px;
-  border-top-left-radius: 20px;
+  object-fit: cover;
+}
+
+.card-content{
+  padding: 0.5rem 0 1rem;
 }
 
 /* Services section styles */
@@ -130,8 +155,8 @@ h1,p, ul {
   align-items: center;
   justify-content: center;
   flex-direction: column;
-  margin: 4.8rem 0;
-  padding: 0 5rem;
+ 
+  padding: 2rem 5rem 5rem;
 }
 
 .my-row {
@@ -154,8 +179,8 @@ h1,p, ul {
   box-shadow:
     0 4px 8px 0 rgba(0, 0, 0, 0.2),
     0 6px 20px 0 rgba(0, 0, 0, 0.19);
-  background-image: linear-gradient(#d82626, #666f6e, #5cf5e3);
-  padding: 5px;
+  background-image: linear-gradient(181deg, rgba(82, 82, 82, 1) 0%, rgba(186, 186, 186, 1) 100%);
+  padding: 10px;
 }
 .my-card:hover {
   color: rgba(255, 255, 255, 1);
@@ -166,7 +191,7 @@ h1,p, ul {
   height: 100px;
   width: 100px;
   border-radius: 50%;
-  background-color: #363d73;
+  background-color: #000000;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -179,13 +204,15 @@ h1,p, ul {
 
 /* Contact section styles */
 .contact {
-  padding: 0 5rem;
+  padding: 2rem 5rem 5rem;
+  background-image: linear-gradient(to top, lightgrey 0%, lightgrey 1%, #e0e0e0 26%, #efefef 48%, #d9d9d9 75%, #bcbcbc 100%);
 }
 
 .contact-content {
   display: flex;
   margin: 3rem 0;
   justify-content: space-between;
+  flex-direction: row-reverse;
 }
 
 .contact-form-container {
@@ -195,7 +222,7 @@ h1,p, ul {
 .contact-form {
   display: flex;
   flex-direction: column;
-  gap: 1.5rem;
+  gap: 1rem;
 }
 
 .contact-form .form-controls {
@@ -207,12 +234,31 @@ h1,p, ul {
 }
 
 .contact-form .form-btn {
-  width: 83%;
+ 
 }
 
 .contact-details {
   width: 100%;
+
 }
+.details{
+  padding: 20px 0px 10px;
+
+}
+.contact-icons{
+  font-size: 30px;
+}
+.contact-heading{
+  
+    margin-top: -28px;
+    margin-left: 40px;
+}
+.contact-text{
+  padding: 12px 0 0px;
+  font-size: 18px;
+}
+
+
 
 /* Footer Styles */
 .footer {
@@ -227,9 +273,7 @@ h1,p, ul {
   justify-content: center;
   height: 50px;
   width: 50px;
-  margin: 1rem 1rem 0 1rem;
-  border-radius: 50%;
-  background-color: #53c8b6;
+  
 }
 
 .footer-links {
@@ -240,8 +284,7 @@ h1,p, ul {
 
 .social-links {
   display: flex;
-  align-items: center;
-  justify-content: center;
+  justify-content: end;
 }
 
 .footer-menu {
@@ -250,42 +293,55 @@ h1,p, ul {
 .footer-menu .footer-menu-list {
   display: flex;
   list-style: none;
+  gap: 12px;
 }
 
 .social-links .footer-menu .footer-menu-list .footer-list-items:hover {
   background-color: #000000;
   color: #ffffff;
   border: 2px solid #00d6d6;
-  outline: none;
+  
+}
+.disclamier{
+  justify-content: center;
+    display: flex;
+    letter-spacing: 4px;
 }
 
 /* utility classes */
 .greet-heading {
   font-size: 1.5rem;
-  font-family: "Sofia", sans-serif;
+  
   font-weight: lighter;
   margin: 0;
-  letter-spacing: 1px;
+  letter-spacing: 2px;
   color: rgb(31, 35, 34);
   border-color: #000000;
+  padding: 10px;
 }
 
 .my-heading {
-  font-size: 2.5rem;
-  font-family: Cinzel, serif;
-  margin: 0;
+  font-size: 3rem;
+  font-family:  serif;
+  font-weight: normal;
+  margin: 2rem;
   color: rgb(0, 0, 0);
+  letter-spacing: 2px;
+  margin-top: 40px;
+
 }
 
 .sub-heading {
   margin: 0;
-  font-size: 0.8rem;
+  font-size: 15px;
   color: #ffffff;
-  font-weight: lighter;
+  font-weight: normal;
+  letter-spacing: 50%;
 }
 
+
 .links:hover {
-  border-bottom: 2px solid #fff;
+  border-bottom: 2px solid #000000;
   border-radius: 40%;
 }
 
@@ -295,10 +351,11 @@ h1,p, ul {
   padding: 5px;
   text-decoration: none;
   color: #fff;
-  background-image: -webkit-linear-gradient(125deg, #f2291b, #f7db25, #84f527);
+  background-image: -webkit-linear-gradient(125deg, #000000, #6e6d63, #000000);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   -webkit-animation: hue 15s infinite linear;
+  
 }
 @-webkit-keyframes hue {
   from {
@@ -351,6 +408,7 @@ h1,p, ul {
 
 .text-center {
   text-align: center;
+  padding: 2rem;
 }
 
 .small-para {
@@ -367,23 +425,19 @@ h1,p, ul {
 }
 
 .hero .greet-heading {
-  color: #ffffff;
-  font-family: "Sofia", sans-serif;
-  text-shadow:
-    0px 0px 10px cyan,
-    0px 0px 20px cyan,
-    0px 0px 40px cyan,
-    0px 0px 80px cyan;
+  color: #000000;
+  letter-spacing: 8px;
+    font-family: serif;
+    font-size: 1rem;
 }
 .hero .my-heading {
-  color: transparent;
-  background-image: linear-gradient(
-    43deg,
-    #4158d0 0%,
-    #00ffdd 40%,
-    #ff0404 100%
-  );
-  -webkit-background-clip: text;
+  background-image: linear-gradient(to right, #245381 50%, #8e1621 50%);
+    color: transparent;
+    text-transform: uppercase;
+    font-size: clamp(51px, 8vw, 8rem);
+   -webkit-background-clip: text;
+   font-weight: 100;
+  
 }
 .intro-buttons .button {
   padding: 10px 20px;
@@ -430,21 +484,29 @@ h1,p, ul {
   outline: none;
 }
 
+
 /* Media query for mobile devices */
 
 @media only screen and (max-width: 600px) {
+  
+  
   .portfolio {
     row-gap: 1rem;
     grid-template-columns: auto;
     display: grid;
+    margin: 0;
+    padding-left: 20px;
+    padding-right: 20px;
   }
   .my-row {
     grid-template-columns: auto;
   }
   .about {
     flex-direction: column-reverse;
-    padding: 3.3rem;
-   
+    padding: 2rem 0;
+  }
+  .about .about-text{
+    padding: 0 4rem;
   }
   .about-image img {
     height: 400px;
@@ -461,7 +523,8 @@ h1,p, ul {
     padding-top: 9px;
   }
   .logo{
-    height: 100px;
+    height: 8rem;
+    height: 8rem;
 
   }
   .greet-heading {
@@ -471,11 +534,48 @@ h1,p, ul {
     margin-top: 9px;
     gap: 10px;
   }
+  .contact-content{
+    flex-direction: column-reverse;
+  }
+ .hero .intro{
+  text-align: center;
+    margin: 50px 5rem;
+    padding-top: 11%;
+    position: absolute;
+ }
+ .services{
+  row-gap: 2rem;
+  padding-left: 20px;
+  padding-right: 20px;
+ }
+ .contact{
+  padding-left: 20px;
+  padding-right: 20px;
+ }
+.contact-details{
+  display: flex;
+    flex-direction: column;
+    padding-top: 40px;
+}
+  
   .my-heading {
    margin: 9px;
+   margin-top: 40px;
+   margin-bottom: 40px;
+   margin-right: 30px;
   }
   .contact-content {
     flex-direction: column;
     gap: 1rem;
+    
   }
+  .hero .bg-video {
+    
+    object-fit: cover;
+}
+.disclamier{
+  padding-bottom: 20px;
+  letter-spacing: 2px;
+}
+
 }

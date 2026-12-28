@@ -54,6 +54,7 @@ h1,h2, h4, p, ul {
 
 .menu-list .menu-list-items {
 
+
 }
 
 /* Main Hero Section Styles */
@@ -522,6 +523,7 @@ h1,h2, h4, p, ul {
     padding-top: 9px;
   }
   .logo{
+    height: 8rem;
     height: 8rem;
 
   }
